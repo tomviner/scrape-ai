@@ -1,5 +1,4 @@
 chat-latest
-chatgpt-image-latest
 gpt-4.1
 gpt-4.1-2025-04-14
 gpt-4.1-mini
@@ -65,8 +64,6 @@ gpt-audio-1.5
 gpt-audio-2025-08-28
 gpt-audio-mini
 gpt-audio-mini-2025-12-15
-gpt-image-1-mini
-gpt-image-1.5
 gpt-image-2
 gpt-image-2-2026-04-21
 gpt-image-2.5-flare
