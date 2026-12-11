@@ -16,14 +16,6 @@ gpt-4o-mini-tts-2025-03-20
 gpt-4o-mini-tts-2025-12-15
 gpt-4o-transcribe
 gpt-4o-transcribe-diarize
-gpt-5
-gpt-5-2025-08-07
-gpt-5-mini
-gpt-5-mini-2025-08-07
-gpt-5-nano
-gpt-5-nano-2025-08-07
-gpt-5-pro
-gpt-5-pro-2025-10-06
 gpt-5-search-api
 gpt-5-search-api-2025-10-14
 gpt-5.1
@@ -86,8 +78,6 @@ gpt-realtime-mini-2025-12-15
 gpt-realtime-translate
 gpt-realtime-whisper
 gpt-transcribe
-o3
-o3-2025-04-16
 omni-moderation-2024-09-26
 omni-moderation-latest
 text-embedding-3-large
